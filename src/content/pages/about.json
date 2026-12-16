@@ -138,10 +138,10 @@
       "h": "Our Team",
       "p": "The people who design, teach and support Neuroseed.",
       "members": [
-        { "name": "Karis Yeung", "role": "Director of Game Experience Design", "img": "/images/karis.jpeg" },
-        { "name": "Bonnie Yip", "role": "Director of Education", "img": "/images/bonnie.webp" },
-        { "name": "Patrick Au Yeung", "role": "Executive Producer, Game Design", "img": "/images/patrick.jpeg" },
+        { "name": "Bonnie Yip", "role": "Director of Game Content", "img": "/images/bonnie.webp" },
         { "name": "Stanly", "role": "Programme Director", "img": "/images/stanly-fung.webp" },
+        { "name": "Patrick Au Yeung", "role": "Executive Producer, Game Design", "img": "/images/patrick.jpeg" },
+        { "name": "Karis Yeung", "role": "Director of Game Experience Design", "img": "/images/karis.jpeg" },
         { "name": "Michelle Yau", "role": "Project Operations Manager", "img": "/images/michelle.jpeg" },
         { "name": "Zoe Chan", "role": "External Affairs Manager ", "img": "/images/zoe.jpeg" }
       ],
