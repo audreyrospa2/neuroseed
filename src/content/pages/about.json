@@ -296,12 +296,12 @@
       "h": "我們的團隊",
       "p": "設計、教授與支持腦力試的人。",
       "members": [
-        { "name": "Bonnie Yip", "role": "Director of Game Content", "img": "/images/bonnie.webp" },
-        { "name": "Stanly", "role": "Programme Director", "img": "/images/stanly-fung.webp" },
-        { "name": "Patrick Au Yeung", "role": "Executive Producer, Game Design", "img": "/images/patrick.jpeg" },
-        { "name": "Karis Yeung", "role": "Director of Game Experience Design", "img": "/images/karis.jpeg" },
-        { "name": "Michelle Yau", "role": "Project Operations Manager", "img": "/images/michelle.jpeg" },
-        { "name": "Zoe Chan", "role": "External Affairs Manager ", "img": "/images/zoe.jpeg" }
+        { "name": "Bonnie Yip", "role": "遊戲內容總監", "img": "/images/bonnie.webp" },
+        { "name": "Stanly", "role": "計劃總監", "img": "/images/stanly-fung.webp" },
+        { "name": "Patrick Au Yeung", "role": "遊戲設計執行監製", "img": "/images/patrick.jpeg" },
+        { "name": "Karis Yeung", "role": "遊戲體驗設計總監", "img": "/images/karis.jpeg" },
+        { "name": "Michelle Yau", "role": "項目營運經理", "img": "/images/michelle.jpeg" },
+        { "name": "Zoe Chan", "role": "對外事務經理", "img": "/images/zoe.jpeg" }
       ],
       "prev": "上一位成員",
       "next": "下一位成員"
